@@ -1,0 +1,1 @@
+Tạo skills cho agent tự xem phim tự viết nội dung review phim dưới góc độ chuyên gia đánh giá, tự tạo video tự lồng tiếng để tạo thành 1 video đánh giá hoàn chỉnh.

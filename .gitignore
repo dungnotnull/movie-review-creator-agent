@@ -1,0 +1,20 @@
+# Agent config
+.commandcode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Knowledge pipeline dedup store (auto-generated at runtime)
+tools/.knowledge_hashes.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env
+.env
